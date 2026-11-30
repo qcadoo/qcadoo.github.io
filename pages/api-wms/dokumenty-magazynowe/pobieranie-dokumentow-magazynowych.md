@@ -107,7 +107,9 @@ Za pomocą tej metody pobierzesz pozycje dokumentów spełniających podane kryt
     "sellingPrice" : sellingPrice,
     "expirationDate" : expirationDate,
     "batchId" : batchId,
-    "storageLocationId" : storageLocationId
+    "storageLocationId" : storageLocationId,
+    "givenUnit" : "givenUnit",
+    "conversion" : conversion
 }]  
 ~~~~~~~~
 

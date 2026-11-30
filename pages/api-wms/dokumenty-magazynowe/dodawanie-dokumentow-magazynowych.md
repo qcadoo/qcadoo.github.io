@@ -74,7 +74,9 @@ Za pomocą tej metody, do istniejącego w qcadoo dokumentu, dodawana jest pozycj
     "sellingPrice" : 4.5,
     "expirationDate" : expirationDate,
     "batchId" : 5,
-    "storageLocationId" : 7
+    "storageLocationId" : 7,
+    "givenUnit" : "kg",
+    "conversion" : 2.5
 }
 ~~~~~~~~
 
@@ -87,7 +89,9 @@ price | liczba(12,5) >=0 |      N      |     N      | cena
 sellingPrice | liczba(12,5) >=0 |      N      |     N      | cena sprzedaży, uzupełniona zostanie tylko w dokumencie WZ, RW lub MM
 expirationDate | data |      N      |     N      | data ważności
 batchId | liczba całkowita |      N      |     N      | id partii
-storageLocationId | liczba całkowita |      N      |     N      | id miejsca składowania
+storageLocationId | liczba całkowita |      N      |     N      | id miejsca składowania. Można podać tylko w dokumencie PZ lub PW. Miejsce musi należeć do magazynu, na który następuje przychód. Jeśli nie zostanie podane, uzupełnione zostanie domyślnym miejscem składowania produktu w tym magazynie (o ile jest aktywne i nie jest miejscem nośnikowym)
+givenUnit | tekst(255) |      N      |     N      | jednostka dodatkowa (jednostka dok.). Jednostka musi istnieć w słowniku jednostek w qcadoo. Jeśli nie zostanie podana, uzupełniona zostanie jednostką dodatkową produktu, a gdy produkt jej nie ma - jednostką podstawową produktu
+conversion | liczba >0 |      N      |     N      | przelicznik z jednostki podstawowej na jednostkę dodatkową. Jeśli nie zostanie podany, przyjmowana jest wartość 1. Przelicznik różny od 1 wymaga jednostki dodatkowej - podanej w żądaniu lub zdefiniowanej w produkcie. Ilość w jednostce dok. wyliczana jest jako ilość * przelicznik
 
 ### Zawartość odpowiedzi
 ~~~~~~~~
