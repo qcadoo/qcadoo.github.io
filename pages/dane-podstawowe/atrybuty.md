@@ -67,6 +67,8 @@ Efekt importu (dla guzika Karo) będzie następujący:
 
 {% include callout.html content="Pamiętaj, że przy imporcie obowiązują takie same walidacje, jak przy ręcznym przypisywaniu atrybutów. Jeśli atrybut jest wyliczeniowy - wartości w arkuszu muszą odpowiadać tym zdefiniowanym w atrybucie. Jeśli wartości atrybutu mają być liczbowe - przypilnujemy, aby wartości atrybutu były liczbą w zadanej precyzji." type="info" %}
 
+Jeśli podczas importu zaznaczysz parametr **Utwórz wartości atrybutu** to lista wartości danego atrybutu zostanie rozbudowana o nowe dane odnalezione w pliku. Innymi słowy: w liście wartości atrybutu wyliczeniowego są zdefiniowane 3 kolory: biały, czarny i zielony. W pliku dla produktu został podany kolor: czerwony. Dzięki zaznaczonemu parametrowi kolor czerwony zostanie dodany do systemu i od razu wykorzystany jako atrybut produktu. Jeśli parametr nie będzie zaznaczony - pojawi się błąd importu. 
+
 Obsługa importu danych z Excel opisana jest również [tutaj](/import-z-excel).
 
 ## Import wartości atrybutów zasobu

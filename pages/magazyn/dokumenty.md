@@ -28,9 +28,11 @@ Rozpocznij od określenia **typu dokumentu** - wybierz odpowiedni z dostępnej l
 
 W zależności od ruchu magazynowego (czy jest to przyjęcie czy wydanie) wskaż z jakiego **magazynu** następuje rozchód lub na jaki magazyn następuje przychód. Możesz ponadto określić **kontrahenta** i jego **adres**, **datę wysyłki** czy zostawić notatkę w polu **opis**.
 
+{% include callout.html content="Data wysyłki może być uzupełniana z automatu na podstawie momentu aktualnego. Aby tak się stało zaznacz [parametr](/parametry-magazyn.html#zakładka-główna---parametry-dokumentów): **Podpowiadaj datę wysyłki**." type="warning" %}
+
 **Numer dokumentu** zostanie nadany automatycznie. Jeśli nie podasz **nazwy**, to do pola zostanie skopiowany numer. Po co osobna nazwa? Np. rejestrujesz dokument PZ od klienta i chcesz zachować jego numerację - wpisz ją w nazwie, a łatwo będzie później dokument znaleźć.
 
-Po wprowadzeniu danych nagłówkowych - zapisz zmiany używając przycisku {% include inline_image.html file="SaveIcon24.png" alt="Przycisk zapisz" %}. Dzięki temu uaktywnią się pozycje. 
+Po wprowadzeniu danych nagłówkowych - zapisz zmiany używając przycisku {% include inline_image.html file="saveIcon24.png" alt="Przycisk zapisz" %}. Dzięki temu uaktywnią się pozycje. 
 --- 
 
 {% include lightbox.html file="magazynDokumentPozycje.png" alt="Pozycje dokumentu magazynowego" caption="Pozycje dokumentu magazynowego" class="float-right" %}
@@ -47,7 +49,7 @@ Wprowadzając pozycję w **dokumencie przychodowym** to Ty podajesz wszystkie do
 - **jednostka dokumentu** - jeśli produkt ma określoną jednostkę dodatkową, to zostanie ona tutaj z automatu uzpełniona i nie będzie mogła być zmieniona. Jeśli natomiast w produkcie określiłeś, że chcesz prowadzić ewidencję magazynową tylko w jednej jednostce (podstawowej) to będziesz mógł wybrać tutaj każdą jednostkę, na którą określono w produkcie przelicznik. A program zawsze dokona przeliczenia na jednostkę podstawową produktu,
 - **przelicznik** - jeśli jednostka podstawowa i jednostka dokumentu są takie same, to przelicznik będzie równy 1. Jeśli jednostka dokumentu jest inna - przelicznik uzupełni się na podstawie definicji produktu, ale będziesz mógł go dowolnie w pozycij dokumentu zmienić. Jak interpretować przelicznik? Na przykładzie: jednostka podstawowa to karton, jednostka dokumentu to sztuka. Jeśli w kartonie jest 10 sztuk, to przelicznik będzie równy 10.
 - **cena** - podaj cenę w jakiej chcesz przyjąć zasób na magazyn,
-- **partia** - jeśli dostawca informuje o numerze partii produktu i chcesz ją ewidencjonować - wprowadź ją do pozycji. Jeśli zaznaczysz w [produkcie parametr](/produkty.html#8-zakładka-partie) 'Ewidencja partii', to przypilnujemy, by partia była uzupełniona,
+- **partia** - jeśli dostawca informuje o numerze partii produktu i chcesz ją ewidencjonować - wprowadź ją do pozycji. Jeśli zaznaczysz w  [produkcie parametr](/produkty.html#8-zakładka-partie) 'Ewidencja partii', to przypilnujemy, by partia była uzupełniona,
 - **data ważności** - podobnie jak z partią: od Ciebie zależy, czy wpisywać numer czy nie. Ale jeśli w produkcie zaznaczysz [parametr](/produkty.html#5-zakładka-charakterystyka-produktu) 'Ewidencja daty ważności', to zapis pozycji się nie uda, jeśli pole pozostanie puste,
 - **data produkcji** - analogicznie jak z datą ważności,
 - **miejsce składowania** - jeśli zależy Ci na określaniu dokładnych lokalizacji produktu to wskaż tutaj miejsce składowania (do wyboru z listy),
@@ -110,7 +112,7 @@ Zapewne zauważyłeś w dokumencie magazynowym kilka funkcji na pasku narzędzio
 
 Zapewne zastanawiasz się do czego służą i czy mogłyby Ci pomóc w codziennej pracy. Proszę bardzo - już wyjaśniam co jest co:
 
-1. **Zapisz jako PDF** - umożliwia wydruk dokumentu w dwóch szablonach: dokument i dyspozycja przesunięcia. Wybierz który dla Ciebie i Twoich pracowników jest czytelniejszy. Dodatkowo (jeśli odpowiednio ustawisz parametry) wydruk dyspozycji może od razu akceptować dokument.
+1. **Zapisz jako PDF** - umożliwia wydruk dokumentu w dwóch szablonach: dokument i dyspozycja przesunięcia. Wybierz który dla Ciebie i Twoich pracowników jest czytelniejszy. Dodatkowo (jeśli odpowiednio ustawisz parametry) wydruk dyspozycji może od razu akceptować dokument. Parametry pozwolą też na oznaczenie miejsc wysokiego składowania.
 2. **Akceptuj** - jeśli wprowadziłeś dokument to aby widoczne były efekty magazynowe musisz go zaakceptować. Zaakceptowany dokument nie będzie mógł być ani edytowany, ani usuwany. Jeśli dokument utworzył zasoby, to możesz w nich zmienić takie dane jak: cena, ilość, data ważności czy partia. 
 3. **Sprawdź stany** - jeśli dokumenty szkicowe nie rezerwują stanów, to na etapie dodawania pozycji dokumentu nie sprawdzamy, czy mamy wystarczającą ilość na magazynie, by móc wydać tyle ile chcesz. Dopiero akceptacja dobierze zasoby i zawoła, że czegoś masz za mało. Ale możesz jeszcze przed akceptacją sprawdzić, czy wszystko uda się rozchodować wywołując funkcję _sprawdź stany_. 
 4. **Dodaj wiele pozycji** - przycisk aktywny w rochodowym dokumencie. Kliknij go jeśli chcesz zaznaczyć wiele zasobów na raz, które mają zostać wydane - program zaciągnie je do dokumentu z ilością ustaloną na podstawie ilości dostępnej w zasobie.
@@ -118,6 +120,7 @@ Zapewne zastanawiasz się do czego służą i czy mogłyby Ci pomóc w codzienne
 6. **Wprowadź ceny** - funkcja pozwala na szybkie wprowadzenie cen do dokumentu. Zaznacz pozycje i kliknij przycisk {% include inline_image.html file="przyciskWprowadzCeny.png" alt="Przycisk Wprowadz ceny" %}. W uruchomionym oknie podawaj ceny, przechodząc do kolejnych komórek TABem na klawiaturze. Funkcja będzie idealnym uzupełnieniem pracy z aplikacją [qcadoo WMS mobile](/wms-wprowadzenie) - magazynier tworzy dokument z aplikacji, podając niezbędne dane magazynowe jak produkt, ilość, miejsce składowania, nośnik, data ważności czy partia, a pracownik biurowy uzupełnia dokument o ceny zakupu, na podstawie dostarczonej faktury.
 7. **Pokaż atrybuty produktu** - zaznacz pozycję dokumentu i kliknij przycisk, aby zobaczyć jakie [atrybuty](/atrybuty) są przypisane do danego produktu. 
 8. **Przypisz numer faktury** - funkcja do wywołania z listy dokumentów dla zaznaczonego 1 dokumentu o typie: _przyjęcie zewnętrzne_ lub _wydanie zewnętrzne_. Pozwala na zachowanie numeru faktury powiązanej z danym dokumentem magazynowym. Numer ten widoczny będzie w kolumnie tabeli dokumentów oraz liście: magazyn > pozycje dokumentów. Funkcja pozwala na szybkie ustalenie, czy np. masz już komplet dokumentów do dostawy, albo od jakiego dostawcy musisz jeszcze uzyskać fakturę (i tutaj podpowiedź: jeśli chcesz znaleźć dokumenty PZ bez faktury, ustaw w filtrze w kolumnie _Typ_ wartość 'przyjęcie zewnętrzne', a w kolumnie _Numer faktury_ wpisz: 'isnull'.).
+9. **Wyślij do WMS** - funkcja do wywołania w sytuacji, gdy korzystasz z aplikacji WMS mobile. Pozwala na przekazanie dokumentu do realizacji w aplikacji. Dokument musi być szkicowy i jeszcze nie wysłany. Przycisk dostępny jest zarówno w szczegółach dokumentu jak i w liście, dla zaznaczonych wielu wierszy. 
 
 ---
 ### Dodatkowe zakładki w dokumencie magazynowym

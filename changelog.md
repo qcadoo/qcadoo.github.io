@@ -7,6 +7,30 @@ permalink: changelog.html
 <details open>
   <summary><h2 class="changelog-main-version">Changelog - 3.2</h2></summary>
 
+<!-- VERSION 3.2.2 -->
+  <details open>
+    <summary class="changelog-summary-h3">3.2.2</summary><br>
+    <table class="changelog-table" border>
+        <tr>
+          <th>Wersja</th>
+          <th>Funkcjonalność</th>
+        </tr>
+        <tr>
+          <td>3.2.2</td>
+          <td>
+          <ul>
+            <li>możliwość wysłania dokumentów do WMS z listy dokumentów,</li>
+            <li>filtrowanie po dowolnym tekście w tabelach analiz,</li>
+            <li>import wartości atrybutu z Excela,</li>
+            <li>nowe API qcadoo WMS - pobieranie firm,</li>
+            <li>rozliczenie produkcji - wliczenie akordu w koszty robocizny.</li>
+          </ul>
+        </td>
+        </tr>
+    </table>
+  </details>
+</details>
+
 <!-- VERSION 3.2.1 -->
   <details open>
     <summary class="changelog-summary-h3">3.2.1</summary><br>
@@ -55,11 +79,11 @@ permalink: changelog.html
 </details>
 
 <!-- VERSION 3.1 -->
-<details open>
+<details>
   <summary><h2 class="changelog-main-version">Changelog - 3.1</h2></summary>
 
 <!-- VERSION 3.1.23 -->
-  <details open>
+  <details>
     <summary class="changelog-summary-h3">3.1.23</summary><br>
     <table class="changelog-table" border>
         <tr>

@@ -94,17 +94,23 @@ Podaj pracownika i kliknij Enter -> program od razu przeskoczy do pola Operacja 
 
 Na podstawie operacji/paczki/zlecenia/zadania uzupełnią się pozostałe dane w terminalu.
 
+---
+
 #### Postęp produkcji pracownika
 
 {% include lightbox.html file="rejestracjaTerminalPostepProdukcjiPracownika.png" alt="Postęp produkcji pracownika" caption="Okno podglądu postępu produkcji pracownika" class="float-right" %}
 
 Jeśli chcesz zobaczyć co już dziś wyprodukowałeś i zarejestrowałeś kliknij w przycisk {% include inline_image.html file="przyciskPostepPracownika.png" alt="Przycisk Postęp pracownika" %} **Postęp pracownika**. W oknie pojawią się informacje o tym na rzecz jakiego zlecenia pracowałeś, jaką wyprodukowałeś ilość i w jakim czasie. Widoczny jest też status rekordu rejestracji - wiesz zatem czy możesz jeszcze meldunek zmienić, czy już jest za późno. Postęp produkcji dotyczy zalogowanego pracownika na zmianie ustawionej w obszarze _Czas pracy_.
 
+---
+
 #### Dostępność surowców 
 
 {% include lightbox.html file="rejestracjaTerminalDostepnoscSurowcow.png" alt="Dostępność surowców" caption="Dostępność surowców potrzebnych do produkcji" class="float-right" %}
 
-O tym jakie produkty będą potrzebne do realizacji produkcji pracownik może dowiedzieć się z obszaru **Produkty wejściowe**. Nie znajdzie tam jednak informacji o tym, czy dany produkt znajduje się na magazynie i w jakiej ilości (weryfikacja taka może być konieczna w przypadku przesuwania surowców na magazyn działowy - jeśli stan nie jest wystarczający, to zapewne przesunięcie jeszcze nie zostało zrealizowane i warto skonsultować sytuację z magazynem). W tym celu został dodany przycisk {% include inline_image.html file="przyciskDostepnoscSurowcow.png" alt="Przycisk Dostępność surowców" %} **Dostępność surowców**. Uruchamia on okno z wszystkimi surowcami potrzebnymi pod dane zlecenie (przycisk uaktywnia się po wybraniu zlecenia w terminalu) i z informacją o stanie na magazynie zdefiniowanym w [przepływach technologii](/technologie-szczegoly.html#przepływy-technologii) (innymi słowy - na magazynie, z którego zaplanowane jest rozchodowanie surowca do produkcji).
+O tym jakie produkty będą potrzebne do realizacji produkcji pracownik może dowiedzieć się z obszaru **Produkty wejściowe**. Nie znajdzie tam jednak informacji o tym, czy dany produkt znajduje się na magazynie i w jakiej ilości (weryfikacja taka może być konieczna w przypadku przesuwania surowców na magazyn działowy - jeśli stan nie jest wystarczający, to zapewne przesunięcie jeszcze nie zostało zrealizowane i warto skonsultować sytuację z magazynem). W tym celu został dodany przycisk {% include inline_image.html file="przyciskDostepnoscSurowcow.png" alt="Przycisk Dostępność surowców" %} **Dostępność surowców**. Uruchamia on okno z wszystkimi surowcami potrzebnymi pod dane zlecenie lub zadanie (przycisk uaktywnia się po wczytaniu zlecenia/zadania w terminalu) i z informacją o stanie na magazynie zdefiniowanym w [przepływach technologii](/technologie-szczegoly.html#przepływy-technologii) (innymi słowy - na magazynie, z którego zaplanowane jest rozchodowanie surowca do produkcji).
+
+{% include callout.html content="Dostępność surowców dla konkretnej raportowanej operacji możliwa jest tylko wówczas, gdy zlecenie rozbite jest na zadania operacyjne. Zadanie do terminala może być wczytane w dowolny sposób - albo przez wybranie z dostępnej w oknie listy, albo przez zekanowanie kodu z karty pracy lub przewodnika." type="warning" %}
 
 ---
 
@@ -164,7 +170,11 @@ W tabeli widoczne są wszystkie zaplanowane do zużycia produkty:
 Pracownik może podać ilość, którą zużył pod dane zlecenie / operacje. Widoczne jest już zaraportowane zużycie (z zaakceptowanych rekordów rejestracji) oraz ilość zaplanowaną do zużycia, wynikającą z norm technologicznych.
 Jeśli w parametrach określono, że zużycie ma być wyliczane na podstawie norm - ilości uzupełnią się po podaniu ilości wyprodukowanej w tabeli Produktów wyjściowych. Jeśli parametr _zezwól na edycję wyliczonej ilości zużytej w terminalu_  nie będzie zaznaczony -> pola te będą wyłączone z edycji.
 
+Jeśli w produkcji zużyta została jedna partia surowca, to możesz jej numer wprowadzić w polu **Partia**, np. wczytując skanerem kod z etykiety. Sprawdzimy czy taki numer istnieje w systemie i podepniemy pod meldunek, przyjmując, że całość zaraportowana zużywa tę partię. Jeśli partii jest więcej, skorzystaj z funkcji [Dodaj partię](/terminal.html#dodaj-partię).
+
 Jeśli nie wszystkie kolumny są Ci potrzebne - ukryj je. A jeśli chcesz mieć pod ręką listę materiałów, nawet gdy nie masz ze sobą komputera, wyeksportuj do PDF dane z tabeli.
+
+---
 
 #### Wykorzystaj zamiennik
 
@@ -177,11 +187,15 @@ Dodatkowo dodany zamiennik w menu kontekstowym będzie miał informację jaki pr
 
 Każda kolejna rejestracja do tego zlecenia będzie miała wśród produktów wejściowych, ten dodany jako zamiennik.
 
+---
+
 #### Zarezerwowane zasoby i funkcja Zmień ilość użytych zasobów
 
 {% include lightbox.html file="terminaProduktyWejscioweZarezerwowaneZasoby.png" alt="Zarezerwowane zasoby w terminalu" caption="Zarezerwowane zasoby w terminalu" class="float-right"  %}
 
 Jeśli dla danego surowca zostały w [zleceniu zarezerwowane zasoby](/zmiana-stanu-zapotrzebowania#rezerwacja-zasobów), to muszą być one wykorzystane podczas produkcji. Informacja o ich numerach umieszczona jest w menu kontekstowym dla danego produktu wejściowego. Dodatkowe informacje o zasobie (m.in. o lokalizacji magazynowej, partii czy przypisanych atrybutach) uzyskasz klikając w przycisk {% include inline_image.html file="przyciskZnakZapytaniaTerminal.png" alt="Znak zapytania" %} przy numerze. Po wpisaniu ilości zużytej, z automatu zostanie ona rozpisana po zarezerwowanych zasobach. Jeśli chcesz zmienić wyliczone ilości (co może mieć zasadność, gdy wykorzystano wiele zasobów) kliknij przycisk **Zmień ilość użytych zasobów** i podaj właściwe ilości. Jest to ważne, aby odpowniednio ukształtował się stan magazynowy. Na podstawie podanych danych zostaną odpowiednio zmiejszone ilości wskazanych zasobów, przez utworzenie dokumentu RW na te właśnie zasoby.
+
+---
 
 #### Atrybuty produktu wejściowego
 
@@ -213,6 +227,8 @@ Potwierdzenie rejestracji w terminalu utworzy [rekord rejestracji](/rejestracja-
 
 Jeśli prowadzisz ewidencję surowców z dokładnością do partii (bo zależy Ci na traceability) to bardzo ważne jest aby pracownicy raportowali zużycie surowców wraz z informacją o ich partii. Dla produktu w tabeli rozwiń menu kontekstowe i wybierz przycisk {% include inline_image.html file="przyciskDodajPartie.png" alt="Dodaj partię" %} **Dodaj partię** i wskaż tą właściwą, z dostępnej listy w genealogii. Jeden surowiec może mieć podanych wiele partii - ilość użyta produktu będzie sumą podanych dla nich ilości.
 Partie zostaną przekazane do tworzonego rekordu rejestracji produkcji, a z niego do założonych dokumentów RW (gdzie zostaną rozchodowane zasoby z tych partii). 
+
+Jeśli zużyta została jedna partia, możesz jej numer zaraportować wprost w linii produktu wejściowego. Będzie szybciej o kilka klików. A jeśli produkty są oklejone etykietami z kodem partii, użyj zewnętrznego czytnika do jej zeskanowania. Dzięki temu ograniczysz pomyłki np. literówki do minimum.
 
 ---
 
