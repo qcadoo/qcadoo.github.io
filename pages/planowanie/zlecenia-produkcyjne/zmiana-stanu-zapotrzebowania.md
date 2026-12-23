@@ -1,5 +1,5 @@
 ---
-title: "Zmiana stanu zapotrzebowania po rozpoczęciu zlecenia"
+title: "Zmiana stanu zapotrzebowania po rozpoczęciu zlecenia - szczegółowe zapotrzebowanie"
 permalink: zmiana-stanu-zapotrzebowania.html 
 ---
 

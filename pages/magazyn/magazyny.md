@@ -34,6 +34,7 @@ Teraz dla magazynu warto ustawić parametry w zakładce: _Metoda rozchodu i atry
 - wybierz **metodę, wg której zasoby mają być wydawane z magazynu**. Dostepne wartości to: FIFO (pierwsze przyszło, pierwsze wyszło), LIFO (ostatnie przyszło, pierwsze wyszło), FEFO (pierwsze traci ważność, pierwsze wyszło). LEFO (ostatnie traci ważność, pierwsze wyszło).
 - określ, czy **niepotwierdzone dokumenty magazynowe mają rezerwować stan**. Jeśli zaznaczysz parametr _szkicowe dokumenty rezerwują stany_ to każda pozycja dokumentu magazynowego rozchodowego o statusie szkic utworzy rezerwację i przeliczy ilość dostępną danego zasobu. Inny dokument tej części nie będzie mógł pobrać.
 - podaj domyślne **miejsce składowania dla przesunięć międzymagazynowych**. Dzięki temu w momencie przesłania produktów na ten magazyn z innego magazynu za pomocą dokumentu MM, wszystkie utworzone zasoby będą miały przypisane wskazane miejsce składowania. Szybko je zlokalizujesz w systemie i będziesz mógł przesunąć je do właściwych lokalizacji. 
+- wskaż **domyślne miejsce składowania dla przyjęć wewnętrznych**, jeśli używasz aplikacji [qcadoo WMS mobile](/wms-wprowadzenie) do przyjmowania wytworzonych wyrobów na magazyn. W procesie ręcznego przyjęcia wewnętrznego, dla każdej pozycji przyjmowanej na dany magazyn, uzupełnimy z automatu podaną tutaj lokalizację.
 
 ---
 

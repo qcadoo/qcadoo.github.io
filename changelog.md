@@ -7,6 +7,29 @@ permalink: changelog.html
 <details open>
   <summary><h2 class="changelog-main-version">Changelog - 3.2</h2></summary>
 
+<!-- VERSION 3.2.3 -->
+  <details open>
+    <summary class="changelog-summary-h3">3.2.3</summary><br>
+    <table class="changelog-table" border>
+        <tr>
+          <th>Wersja</th>
+          <th>Funkcjonalność</th>
+        </tr>
+        <tr>
+          <td>3.2.3</td>
+          <td>
+          <ul>
+            <li>prace nad bezpieczeństwem systemu,</li>
+            <li>Gantt zadań operacyjnych - lista pracowników ograniczona do działu,</li>
+            <li>wprowadzenie limitu danych eksportowanych do pliku ,</li>
+            <li>nowy proces WMS mobile - PW ręczne.</li>
+          </ul>
+        </td>
+        </tr>
+    </table>
+  </details>
+</details>
+
 <!-- VERSION 3.2.2 -->
   <details open>
     <summary class="changelog-summary-h3">3.2.2</summary><br>
@@ -54,7 +77,7 @@ permalink: changelog.html
 </details>
 
 <!-- VERSION 3.2.0 -->
-  <details open>
+  <details>
     <summary class="changelog-summary-h3">3.2.0</summary><br>
     <table class="changelog-table" border>
         <tr>

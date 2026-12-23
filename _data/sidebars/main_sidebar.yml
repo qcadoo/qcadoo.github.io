@@ -776,7 +776,7 @@ entries:
           output: web
           url: /przewodnik-produkcyjny.html
 
-        - title: Zmiana stanu zapotrzebowania po rozpoczęciu zlecenia
+        - title: Szczegółowe zapotrzebowanie
           output: web
           url: /zmiana-stanu-zapotrzebowania.html
 
@@ -1313,6 +1313,10 @@ entries:
             - title: Dokumenty PZ
               output: web
               url: /wms-dokumenty-pz.html
+
+            - title: Przyjęcie wewnętrzne ręczne
+              output: web
+              url: /wms-reczny-pw.html
 
         - title: qcadoo WMS mobile - wydania
           output: web
